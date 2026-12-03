@@ -1,6 +1,6 @@
 # 2609076004_Nendra-Haikal-Nurcahyo_projekuts_kalkulator-daya-pada-hp-dan-laptop-dan-menghitung-biaya
 
-PROGAM KALKULATOR DAYA MENGHITUNG BIAYANYA DALAM HP DAN LAPTOP di buat oleh Nendra haikal nur cahyo dengan studi kasus:## Latar Belakang
+PROGAM KALKULATOR DAYA MENGHITUNG BIAYANYA DALAM HP DAN LAPTOP di buat oleh Nendra haikal nur cahyo dengan studi kasus:
 
 Penggunaan perangkat elektronik seperti handphone (HP) dan laptop sudah menjadi bagian dari kehidupan sehari-hari, baik untuk kegiatan belajar, bekerja, maupun berkomunikasi. Kedua perangkat tersebut membutuhkan energi listrik untuk mengisi daya baterai agar dapat digunakan kembali. Dalam proses pengisian baterai, daya charger dan lama waktu pengisian menjadi faktor yang memengaruhi jumlah energi listrik yang digunakan. Namun, sebagian pengguna belum mengetahui berapa besar konsumsi energi listrik yang dibutuhkan serta perkiraan biaya yang harus dikeluarkan untuk mengisi daya perangkat tersebut.
 
